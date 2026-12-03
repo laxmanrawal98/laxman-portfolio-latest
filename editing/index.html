@@ -289,6 +289,18 @@
       </div>
     </section>
 
+    <!-- CAREER ROADMAP -->
+    <section class="career" id="career">
+      <div class="career-head">
+        <p class="eyebrow">✳ Professional Journey</p>
+        <h2 class="section-title">Career <em>roadmap</em></h2>
+        <p class="section-note">Select a stop on the timeline, the panel below updates with that chapter.</p>
+      </div>
+
+      <div class="timeline" id="career-timeline" role="tablist" aria-label="Career stops"></div>
+      <div class="career-panel" id="career-panel"></div>
+    </section>
+
     <!-- 4. PROCESS (3x2 GRID) -->
     <section class="process" id="process">
       <div class="section-head">
@@ -601,6 +613,100 @@
           document.body.style.overflow = "hidden";
         });
       });
+
+      /* Career Roadmap (same interactive timeline as laxmanrawal.in) */
+      const careerStops = [
+        {
+          company: "Scalify With AI",
+          role: "Ex-Founder",
+          dates: "Jun 2025 - Present",
+          location: "Remote / India",
+          tag: "Founder",
+          summary: "Building AI operating systems for growth-stage businesses, WhatsApp & voice agents, IoT automation, and ERP platforms instrumented against real P&L.",
+          impacts: [
+            "Shipped multi-agent workflows across construction, medical hospitality, real estate, and solar.",
+            "Turned operational leaks into stage-gated systems with before/after receipts founders can read in seconds.",
+            "Combined agent design and instrumentation so every system pays for itself.",
+          ],
+          skills: ["Generative AI", "Agentic Workflows", "Enterprise Automation", "AI System Design"],
+        },
+        {
+          company: "Amazon",
+          role: "Senior Risk Investigation Specialist",
+          dates: "Sept 2021 - Oct 2024",
+          location: "Bengaluru, India",
+          tag: "Full-time",
+          summary: "Led high-stakes investigation of complex financial fraud, seller compliance risk, and cross-border transactional anomalies.",
+          impacts: [
+            "Investigated complex multi-million dollar fraud patterns across global Amazon marketplaces.",
+            "Developed predictive risk indicators and anomaly rule sets that reduced fraud false-positives by 28%.",
+            "Mentored junior investigators and established standard operational playbooks.",
+          ],
+          skills: ["Risk Analytics", "Financial Fraud Investigation", "Pattern Recognition"],
+        },
+        {
+          company: "GRV & PK Associates",
+          role: "CA Article",
+          dates: "Feb 2018 - Dec 2020",
+          location: "India",
+          tag: "Articleship",
+          summary: "Developed core expertise in audit discipline, financial reporting, and operational detail.",
+          impacts: [
+            "Supported statutory and internal audit cycles across client books.",
+            "Built fluency in financial controls, reconciliations, and compliance documentation.",
+          ],
+          skills: ["Audit", "Financial Controls", "Compliance", "Accounting", "Reporting"],
+        },
+      ];
+
+      const careerTimeline = document.getElementById("career-timeline");
+      const careerPanel = document.getElementById("career-panel");
+      let careerIndex = 0;
+
+      const renderCareerPanel = (item) => {
+        if (!careerPanel) return;
+        careerPanel.innerHTML = `
+          <article class="career-card">
+            <div class="career-card-top">
+              <div>
+                <h3>${item.role} <span>@ ${item.company}</span></h3>
+                <p class="career-meta">${item.dates} · ${item.location}</p>
+              </div>
+              <span class="tl-tag">${item.tag}</span>
+            </div>
+            <p class="career-summary">${item.summary}</p>
+            <p class="career-impacts-label">Key impact &amp; accomplishments</p>
+            <ul class="career-impacts">${item.impacts.map((t) => `<li>${t}</li>`).join("")}</ul>
+            <div class="career-skills">
+              <span>Core competencies</span>
+              ${item.skills.map((s) => `<span class="pill">${s}</span>`).join("")}
+            </div>
+          </article>
+        `;
+      };
+
+      const renderTimeline = () => {
+        if (!careerTimeline) return;
+        careerTimeline.innerHTML = careerStops
+          .map((c, i) => `
+            <button class="tl-stop${i === careerIndex ? " is-active" : ""}" type="button" role="tab" aria-selected="${i === careerIndex}" data-i="${i}">
+              <div class="tl-date">${c.dates}</div>
+              <div class="tl-dot" aria-hidden="true"></div>
+              <div class="tl-company">${c.company}</div>
+              <div class="tl-role">${c.role}</div>
+              <span class="tl-tag">${c.tag}</span>
+            </button>`)
+          .join("");
+        renderCareerPanel(careerStops[careerIndex]);
+      };
+
+      careerTimeline?.addEventListener("click", (e) => {
+        const btn = e.target.closest(".tl-stop");
+        if (!btn) return;
+        careerIndex = Number(btn.dataset.i);
+        renderTimeline();
+      });
+      renderTimeline();
 
       /* Floating Tech Stack Bubbles (same physics as laxmanrawal.in) */
       const arena = document.getElementById("bubble-arena");
