@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320" width="640" height="320">
+  <rect width="640" height="320" rx="12" fill="#16140f"/>
+  <circle cx="520" cy="70" r="160" fill="#e8480c" opacity="0.16"/>
+  <!-- Brief document -->
+  <rect x="48" y="42" width="290" height="236" rx="12" fill="#211e18" stroke="#f2eee3" stroke-opacity="0.18" stroke-width="1.5"/>
+  <rect x="74" y="72" width="90" height="10" rx="5" fill="#e8480c"/>
+  <rect x="74" y="102" width="210" height="12" rx="6" fill="#f2eee3" opacity="0.8"/>
+  <rect x="74" y="126" width="175" height="8" rx="4" fill="#f2eee3" opacity="0.35"/>
+  <rect x="74" y="156" width="235" height="44" rx="8" fill="#16140f" stroke="#e8480c" stroke-opacity="0.4"/>
+  <circle cx="98" cy="178" r="8" fill="#e8480c"/>
+  <rect x="118" y="173" width="140" height="10" rx="5" fill="#f2eee3" opacity="0.65"/>
+  <rect x="74" y="218" width="95" height="28" rx="14" fill="#e8480c" opacity="0.22" stroke="#e8480c"/>
+  <rect x="180" y="218" width="110" height="28" rx="14" fill="#f2eee3" opacity="0.08"/>
+  <!-- Target / Audience radar -->
+  <circle cx="475" cy="160" r="92" fill="none" stroke="#f2eee3" stroke-opacity="0.15" stroke-width="1.5"/>
+  <circle cx="475" cy="160" r="60" fill="none" stroke="#e8480c" stroke-opacity="0.4" stroke-width="1.5"/>
+  <circle cx="475" cy="160" r="28" fill="#e8480c" opacity="0.25" stroke="#e8480c" stroke-width="2"/>
+  <circle cx="475" cy="160" r="8" fill="#e8480c"/>
+</svg>
