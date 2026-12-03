@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <radialGradient id="mbg" cx="72%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#361c11"/>
+      <stop offset="55%" stop-color="#181511"/>
+      <stop offset="100%" stop-color="#0d0c09"/>
+    </radialGradient>
+    <linearGradient id="glass" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f2eee3" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#f2eee3" stop-opacity="0.03"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#e8480c"/>
+      <stop offset="100%" stop-color="#ff8a4c"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="720" fill="url(#mbg)"/>
+  <!-- Perspective grid -->
+  <g stroke="#f2eee3" stroke-opacity="0.06" stroke-width="1">
+    <line x1="0" y1="180" x2="1280" y2="180"/>
+    <line x1="0" y1="360" x2="1280" y2="360"/>
+    <line x1="0" y1="540" x2="1280" y2="540"/>
+    <line x1="320" y1="0" x2="320" y2="720"/>
+    <line x1="640" y1="0" x2="640" y2="720"/>
+    <line x1="960" y1="0" x2="960" y2="720"/>
+  </g>
+  <!-- Kinetic bezier spline -->
+  <path d="M 120 520 C 340 160, 560 580, 780 260 C 920 80, 1080 340, 1180 200" fill="none" stroke="url(#accentGrad)" stroke-width="5"/>
+  <!-- Floating 3D UI cards -->
+  <g transform="translate(260 150) rotate(-6)">
+    <rect width="420" height="250" rx="18" fill="url(#glass)" stroke="#f2eee3" stroke-opacity="0.22" stroke-width="2"/>
+    <rect x="28" y="32" width="120" height="14" rx="7" fill="#e8480c"/>
+    <rect x="28" y="68" width="320" height="18" rx="9" fill="#f2eee3" opacity="0.65"/>
+    <rect x="28" y="102" width="240" height="12" rx="6" fill="#f2eee3" opacity="0.3"/>
+    <rect x="28" y="150" width="364" height="68" rx="12" fill="#e8480c" opacity="0.2" stroke="#e8480c" stroke-opacity="0.5"/>
+  </g>
+  <g transform="translate(610 240) rotate(4)">
+    <rect width="400" height="240" rx="18" fill="url(#glass)" stroke="#f2eee3" stroke-opacity="0.28" stroke-width="2"/>
+    <circle cx="70" cy="70" r="28" fill="#e8480c" opacity="0.9"/>
+    <rect x="118" y="54" width="180" height="14" rx="7" fill="#f2eee3" opacity="0.8"/>
+    <rect x="118" y="78" width="120" height="10" rx="5" fill="#f2eee3" opacity="0.4"/>
+    <polyline points="42,190 120,150 190,170 270,115 355,135" fill="none" stroke="#e8480c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <!-- Keyframe diamond nodes -->
+  <rect x="772" y="252" width="16" height="16" transform="rotate(45 780 260)" fill="#f2eee3"/>
+  <rect x="1172" y="192" width="16" height="16" transform="rotate(45 1180 200)" fill="#e8480c"/>
+</svg>

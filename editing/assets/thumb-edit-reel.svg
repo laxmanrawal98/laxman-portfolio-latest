@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 1280" width="720" height="1280">
+  <defs>
+    <radialGradient id="studio" cx="50%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#2e261f"/>
+      <stop offset="60%" stop-color="#171410"/>
+      <stop offset="100%" stop-color="#0b0a08"/>
+    </radialGradient>
+    <radialGradient id="rim" cx="50%" cy="38%" r="45%">
+      <stop offset="0%" stop-color="#e8480c" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#e8480c" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="720" height="1280" fill="url(#studio)"/>
+  <circle cx="360" cy="440" r="340" fill="url(#rim)"/>
+  <!-- Acoustic wall slats -->
+  <g opacity="0.16" fill="#d8cbb8">
+    <rect x="60" y="0" width="14" height="1280"/>
+    <rect x="110" y="0" width="14" height="1280"/>
+    <rect x="160" y="0" width="14" height="1280"/>
+    <rect x="546" y="0" width="14" height="1280"/>
+    <rect x="596" y="0" width="14" height="1280"/>
+    <rect x="646" y="0" width="14" height="1280"/>
+  </g>
+  <!-- Speaker silhouette -->
+  <circle cx="360" cy="400" r="95" fill="#25201a" stroke="#e8480c" stroke-opacity="0.45" stroke-width="3"/>
+  <path d="M180 860 C180 620 260 540 360 540 C460 540 540 620 540 860 Z" fill="#211c17"/>
+  <!-- Broadcast mic & boom arm -->
+  <path d="M520 980 L410 660" stroke="#4a463c" stroke-width="14" stroke-linecap="round"/>
+  <rect x="355" y="560" width="76" height="130" rx="38" fill="#16140f" stroke="#8a8274" stroke-width="3"/>
+  <line x1="370" y1="600" x2="416" y2="600" stroke="#e8480c" stroke-width="3" opacity="0.8"/>
+  <line x1="370" y1="620" x2="416" y2="620" stroke="#e8480c" stroke-width="3" opacity="0.6"/>
+  <line x1="370" y1="640" x2="416" y2="640" stroke="#e8480c" stroke-width="3" opacity="0.4"/>
+  <!-- Audio waveform bars -->
+  <g fill="#e8480c" opacity="0.75">
+    <rect x="150" y="960" width="10" height="40" rx="5"/>
+    <rect x="174" y="940" width="10" height="80" rx="5"/>
+    <rect x="198" y="915" width="10" height="130" rx="5"/>
+    <rect x="222" y="950" width="10" height="60" rx="5"/>
+    <rect x="246" y="930" width="10" height="100" rx="5"/>
+    <rect x="270" y="965" width="10" height="30" rx="5"/>
+    <rect x="294" y="925" width="10" height="110" rx="5"/>
+    <rect x="318" y="945" width="10" height="70" rx="5"/>
+    <rect x="342" y="905" width="10" height="150" rx="5"/>
+    <rect x="366" y="935" width="10" height="90" rx="5"/>
+    <rect x="390" y="955" width="10" height="50" rx="5"/>
+    <rect x="414" y="920" width="10" height="120" rx="5"/>
+    <rect x="438" y="945" width="10" height="70" rx="5"/>
+    <rect x="462" y="960" width="10" height="40" rx="5"/>
+    <rect x="486" y="930" width="10" height="100" rx="5"/>
+    <rect x="510" y="950" width="10" height="60" rx="5"/>
+    <rect x="534" y="965" width="10" height="30" rx="5"/>
+    <rect x="558" y="940" width="10" height="80" rx="5"/>
+  </g>
+</svg>

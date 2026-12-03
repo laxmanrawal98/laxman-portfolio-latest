@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 1280" width="720" height="1280">
+  <defs>
+    <radialGradient id="bbg" cx="50%" cy="42%" r="65%">
+      <stop offset="0%" stop-color="#3f2111"/>
+      <stop offset="60%" stop-color="#171310"/>
+      <stop offset="100%" stop-color="#0b0908"/>
+    </radialGradient>
+    <linearGradient id="can" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1c1915"/>
+      <stop offset="30%" stop-color="#38322a"/>
+      <stop offset="60%" stop-color="#191612"/>
+      <stop offset="100%" stop-color="#0c0b09"/>
+    </linearGradient>
+    <radialGradient id="canGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#e8480c" stop-opacity="0.48"/>
+      <stop offset="100%" stop-color="#e8480c" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="720" height="1280" fill="url(#bbg)"/>
+  <circle cx="360" cy="590" r="320" fill="url(#canGlow)"/>
+  <!-- Chilled beverage can -->
+  <rect x="240" y="340" width="240" height="540" rx="28" fill="url(#can)" stroke="#e8480c" stroke-opacity="0.45" stroke-width="2"/>
+  <ellipse cx="360" cy="340" rx="110" ry="18" fill="#524a3f"/>
+  <rect x="240" y="480" width="240" height="160" fill="#e8480c" opacity="0.88"/>
+  <rect x="275" y="535" width="170" height="16" rx="8" fill="#16140f"/>
+  <rect x="300" y="568" width="120" height="10" rx="5" fill="#f2eee3" opacity="0.85"/>
+  <!-- Condensation droplets -->
+  <g fill="#f2eee3" opacity="0.42">
+    <circle cx="285" cy="410" r="6"/>
+    <circle cx="425" cy="435" r="8"/>
+    <circle cx="315" cy="720" r="7"/>
+    <circle cx="435" cy="760" r="5"/>
+    <circle cx="275" cy="790" r="9"/>
+  </g>
+</svg>

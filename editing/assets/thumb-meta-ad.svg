@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 1280" width="720" height="1280">
+  <defs>
+    <radialGradient id="bg" cx="65%" cy="28%" r="70%">
+      <stop offset="0%" stop-color="#4a2818"/>
+      <stop offset="55%" stop-color="#1e1712"/>
+      <stop offset="100%" stop-color="#110e0b"/>
+    </radialGradient>
+    <linearGradient id="pedestal" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#d8cbb8"/>
+      <stop offset="100%" stop-color="#9e8f7a"/>
+    </linearGradient>
+    <linearGradient id="bottle" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#5c2808"/>
+      <stop offset="35%" stop-color="#e87a24"/>
+      <stop offset="70%" stop-color="#b84a10"/>
+      <stop offset="100%" stop-color="#3a1604"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="45%" r="45%">
+      <stop offset="0%" stop-color="#e8480c" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#e8480c" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="720" height="1280" fill="url(#bg)"/>
+  <circle cx="420" cy="460" r="380" fill="url(#glow)"/>
+  <!-- Sunlit window shadow slats -->
+  <g opacity="0.12" fill="#f2eee3">
+    <polygon points="0,120 720,0 720,90 0,210"/>
+    <polygon points="0,300 720,180 720,270 0,390"/>
+    <polygon points="0,480 720,360 720,450 0,570"/>
+  </g>
+  <!-- Travertine stone pedestal -->
+  <rect x="150" y="760" width="420" height="520" rx="12" fill="url(#pedestal)"/>
+  <rect x="150" y="760" width="420" height="16" fill="#ede3d4" opacity="0.55"/>
+  <!-- Serum bottle -->
+  <rect x="275" y="455" width="170" height="305" rx="28" fill="url(#bottle)"/>
+  <rect x="295" y="475" width="24" height="255" rx="12" fill="#fff" opacity="0.18"/>
+  <!-- Bottle label -->
+  <rect x="292" y="545" width="136" height="145" rx="6" fill="#f2eee3" opacity="0.92"/>
+  <rect x="316" y="578" width="88" height="8" rx="4" fill="#16140f"/>
+  <rect x="328" y="600" width="64" height="5" rx="2.5" fill="#4a463c" opacity="0.7"/>
+  <rect x="316" y="642" width="88" height="22" rx="11" fill="#e8480c"/>
+  <!-- Dropper cap -->
+  <rect x="322" y="405" width="76" height="52" rx="6" fill="#16140f"/>
+  <rect x="342" y="340" width="36" height="68" rx="18" fill="#2b2620"/>
+  <!-- Floating droplets -->
+  <circle cx="230" cy="540" r="10" fill="#f2eee3" opacity="0.35"/>
+  <circle cx="495" cy="480" r="14" fill="#e87a24" opacity="0.45"/>
+  <circle cx="475" cy="640" r="7" fill="#f2eee3" opacity="0.3"/>
+</svg>
