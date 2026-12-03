@@ -1,19 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320" width="640" height="320">
-  <rect width="640" height="320" rx="12" fill="#16140f"/>
-  <circle cx="380" cy="140" r="180" fill="#e8480c" opacity="0.2"/>
-  <!-- Prompt bar -->
-  <rect x="44" y="40" width="552" height="48" rx="24" fill="#211e18" stroke="#e8480c" stroke-opacity="0.55" stroke-width="1.5"/>
-  <circle cx="72" cy="64" r="10" fill="#e8480c"/>
-  <rect x="96" y="59" width="260" height="10" rx="5" fill="#f2eee3" opacity="0.7"/>
-  <rect x="492" y="50" width="88" height="28" rx="14" fill="#e8480c"/>
-  <!-- Generated visual frames -->
-  <rect x="44" y="112" width="330" height="168" rx="12" fill="#261f19" stroke="#f2eee3" stroke-opacity="0.2" stroke-width="1.5"/>
-  <path d="M84 240 L170 155 L240 215 L295 170 L345 240 Z" fill="#e8480c" opacity="0.35"/>
-  <circle cx="290" cy="152" r="20" fill="#e8480c" opacity="0.85"/>
-  <!-- Style-lock swatches -->
-  <rect x="394" y="112" width="202" height="168" rx="12" fill="#211e18" stroke="#f2eee3" stroke-opacity="0.16"/>
-  <rect x="416" y="136" width="72" height="54" rx="8" fill="#e8480c"/>
-  <rect x="502" y="136" width="72" height="54" rx="8" fill="#f2eee3" opacity="0.85"/>
-  <rect x="416" y="204" width="72" height="54" rx="8" fill="#3a332a"/>
-  <rect x="502" y="204" width="72" height="54" rx="8" fill="#8b3312"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" width="320" height="320">
+  <rect width="320" height="320" rx="16" fill="#16140f"/>
+  <rect x="32" y="34" width="256" height="40" rx="20" fill="#211e18" stroke="#e8480c" stroke-opacity="0.65" stroke-width="1.5"/>
+  <circle cx="56" cy="54" r="8" fill="#e8480c"/>
+  <rect x="76" y="49" width="124" height="10" rx="5" fill="#f2eee3" opacity="0.7"/>
+  <rect x="216" y="42" width="58" height="24" rx="12" fill="#e8480c"/>
+  <rect x="32" y="92" width="256" height="128" rx="12" fill="#261f19" stroke="#f2eee3" stroke-opacity="0.2" stroke-width="1.5"/>
+  <path d="M58 196 L124 128 L178 176 L222 142 L262 196 Z" fill="#e8480c" opacity="0.4"/>
+  <circle cx="222" cy="128" r="16" fill="#e8480c" opacity="0.9"/>
+  <rect x="32" y="238" width="54" height="46" rx="8" fill="#e8480c"/>
+  <rect x="99" y="238" width="54" height="46" rx="8" fill="#f2eee3" opacity="0.88"/>
+  <rect x="166" y="238" width="54" height="46" rx="8" fill="#3a332a"/>
+  <rect x="234" y="238" width="54" height="46" rx="8" fill="#8b3312"/>
 </svg>
