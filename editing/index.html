@@ -114,9 +114,10 @@
       </div>
 
       <div class="bento-grid" id="bento-grid">
-        <!-- Row 1-2: 16:9 Horizontal + two 9:16 Vertical -->
+        <!-- 16:9 Top-Left: AI Commercials -->
         <article class="bento-card bento-card--wide" data-category="ai-commercials">
           <button class="bento-stage" type="button" data-youtube-id="">
+            <img class="bento-thumb" src="assets/thumb-ai-commercial.jpg" alt="AI Brand Commercial thumbnail" />
             <div class="bento-top">
               <span class="bento-tag">AI Commercials</span>
               <span class="bento-ratio">16:9</span>
@@ -131,8 +132,9 @@
           </button>
         </article>
 
+        <!-- 9:16 Tall Right 1: Meta Ads -->
         <article class="bento-card bento-card--tall" data-category="meta-ads">
-          <button class="bento-stage" type="button" data-youtube-id="">
+          <button class="bento-stage bento-stage--meta" type="button" data-youtube-id="">
             <div class="bento-top">
               <span class="bento-tag">Meta Ads</span>
               <span class="bento-ratio">9:16</span>
@@ -147,8 +149,9 @@
           </button>
         </article>
 
+        <!-- 9:16 Tall Right 2: Edits -->
         <article class="bento-card bento-card--tall" data-category="edits">
-          <button class="bento-stage" type="button" data-youtube-id="">
+          <button class="bento-stage bento-stage--edits" type="button" data-youtube-id="">
             <div class="bento-top">
               <span class="bento-tag">Edits</span>
               <span class="bento-ratio">9:16</span>
@@ -163,41 +166,9 @@
           </button>
         </article>
 
-        <!-- Row 3-4: two 9:16 Vertical + 16:9 Horizontal -->
-        <article class="bento-card bento-card--tall" data-category="motion-design">
-          <button class="bento-stage" type="button" data-youtube-id="">
-            <div class="bento-top">
-              <span class="bento-tag">Motion Design</span>
-              <span class="bento-ratio">9:16</span>
-            </div>
-            <span class="bento-play" aria-hidden="true">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="#ffffff"><path d="M8 5v14l11-7z"/></svg>
-            </span>
-            <div class="bento-bottom">
-              <h3 class="bento-title">Kinetic UI &amp; Typography</h3>
-              <p class="bento-meta">2D/3D motion · Micro-animations</p>
-            </div>
-          </button>
-        </article>
-
-        <article class="bento-card bento-card--tall" data-category="meta-ads">
-          <button class="bento-stage" type="button" data-youtube-id="">
-            <div class="bento-top">
-              <span class="bento-tag">Meta Ads</span>
-              <span class="bento-ratio">9:16</span>
-            </div>
-            <span class="bento-play" aria-hidden="true">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="#ffffff"><path d="M8 5v14l11-7z"/></svg>
-            </span>
-            <div class="bento-bottom">
-              <h3 class="bento-title">UGC Performance Creative</h3>
-              <p class="bento-meta">Paid social · Conversion cut</p>
-            </div>
-          </button>
-        </article>
-
+        <!-- 16:9 Bottom-Left: Motion Design -->
         <article class="bento-card bento-card--wide" data-category="motion-design">
-          <button class="bento-stage" type="button" data-youtube-id="">
+          <button class="bento-stage bento-stage--motion" type="button" data-youtube-id="">
             <div class="bento-top">
               <span class="bento-tag">Motion Design</span>
               <span class="bento-ratio">16:9</span>
@@ -207,7 +178,7 @@
             </span>
             <div class="bento-bottom">
               <h3 class="bento-title">SaaS Product Launch Film</h3>
-              <p class="bento-meta">Explainer motion · Sound design</p>
+              <p class="bento-meta">3D motion · Kinetic UI · Sound design</p>
             </div>
           </button>
         </article>
@@ -255,11 +226,13 @@
         }
       });
 
+      const grid = document.getElementById("bento-grid");
       const tabs = document.querySelectorAll(".work-tab");
       const cards = document.querySelectorAll(".bento-card");
       tabs.forEach((tab) => {
         tab.addEventListener("click", () => {
           const filter = tab.dataset.filter;
+          grid?.classList.toggle("is-filtered", filter !== "all");
           tabs.forEach((t) => {
             const active = t === tab;
             t.classList.toggle("is-active", active);
