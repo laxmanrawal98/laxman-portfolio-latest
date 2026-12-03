@@ -114,9 +114,9 @@
       </div>
 
       <div class="bento-grid" id="bento-grid">
-        <!-- 16:9 Top-Left: AI Commercials -->
-        <article class="bento-card bento-card--wide" data-category="ai-commercials">
-          <button class="bento-stage" type="button" data-youtube-id="">
+        <!-- ALL TAB: 4-card Bento (2 horizontal 16:9 + 2 vertical 9:16) -->
+        <article class="bento-card bento-card--wide" data-tabs="all">
+          <button class="bento-stage" type="button" data-youtube-id="" data-title="AI Brand Commercial · Spec Film" data-ratio="16:9">
             <img class="bento-thumb" src="assets/thumb-ai-commercial.jpg" alt="AI Brand Commercial thumbnail" />
             <div class="bento-top">
               <span class="bento-tag">AI Commercials</span>
@@ -132,9 +132,8 @@
           </button>
         </article>
 
-        <!-- 9:16 Tall Right 1: Meta Ads -->
-        <article class="bento-card bento-card--tall" data-category="meta-ads">
-          <button class="bento-stage bento-stage--meta" type="button" data-youtube-id="">
+        <article class="bento-card bento-card--tall" data-tabs="all">
+          <button class="bento-stage bento-stage--meta" type="button" data-youtube-id="" data-title="High-ROAS Hook Ad" data-ratio="9:16">
             <div class="bento-top">
               <span class="bento-tag">Meta Ads</span>
               <span class="bento-ratio">9:16</span>
@@ -149,9 +148,8 @@
           </button>
         </article>
 
-        <!-- 9:16 Tall Right 2: Edits -->
-        <article class="bento-card bento-card--tall" data-category="edits">
-          <button class="bento-stage bento-stage--edits" type="button" data-youtube-id="">
+        <article class="bento-card bento-card--tall" data-tabs="all">
+          <button class="bento-stage bento-stage--edits" type="button" data-youtube-id="" data-title="Founder Talking-Head Reel" data-ratio="9:16">
             <div class="bento-top">
               <span class="bento-tag">Edits</span>
               <span class="bento-ratio">9:16</span>
@@ -166,9 +164,8 @@
           </button>
         </article>
 
-        <!-- 16:9 Bottom-Left: Motion Design -->
-        <article class="bento-card bento-card--wide" data-category="motion-design">
-          <button class="bento-stage bento-stage--motion" type="button" data-youtube-id="">
+        <article class="bento-card bento-card--wide" data-tabs="all">
+          <button class="bento-stage bento-stage--motion" type="button" data-youtube-id="" data-title="SaaS Product Launch Film" data-ratio="16:9">
             <div class="bento-top">
               <span class="bento-tag">Motion Design</span>
               <span class="bento-ratio">16:9</span>
@@ -182,9 +179,114 @@
             </div>
           </button>
         </article>
+
+        <!-- META ADS TAB: 3 Vertical Cards -->
+        <article class="bento-card is-hidden" data-tabs="meta-ads">
+          <button class="bento-stage bento-stage--meta" type="button" data-youtube-id="" data-title="High-ROAS Hook Ad" data-ratio="9:16">
+            <div class="bento-top"><span class="bento-tag">Meta Ads</span><span class="bento-ratio">9:16</span></div>
+            <span class="bento-play" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="#ffffff"><path d="M8 5v14l11-7z"/></svg></span>
+            <div class="bento-bottom"><h3 class="bento-title">High-ROAS Hook Ad</h3><p class="bento-meta">Direct-response · 3s hook</p></div>
+          </button>
+        </article>
+        <article class="bento-card is-hidden" data-tabs="meta-ads">
+          <button class="bento-stage bento-stage--meta" type="button" data-youtube-id="" data-title="UGC Performance Creative" data-ratio="9:16">
+            <div class="bento-top"><span class="bento-tag">Meta Ads</span><span class="bento-ratio">9:16</span></div>
+            <span class="bento-play" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="#ffffff"><path d="M8 5v14l11-7z"/></svg></span>
+            <div class="bento-bottom"><h3 class="bento-title">UGC Performance Creative</h3><p class="bento-meta">Paid social · Conversion cut</p></div>
+          </button>
+        </article>
+        <article class="bento-card is-hidden" data-tabs="meta-ads">
+          <button class="bento-stage bento-stage--meta" type="button" data-youtube-id="" data-title="D2C Product Offer Reel" data-ratio="9:16">
+            <div class="bento-top"><span class="bento-tag">Meta Ads</span><span class="bento-ratio">9:16</span></div>
+            <span class="bento-play" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="#ffffff"><path d="M8 5v14l11-7z"/></svg></span>
+            <div class="bento-bottom"><h3 class="bento-title">D2C Product Offer Reel</h3><p class="bento-meta">Problem-agitate-solve · CTA</p></div>
+          </button>
+        </article>
+
+        <!-- EDITS TAB: 3 Vertical Cards -->
+        <article class="bento-card is-hidden" data-tabs="edits">
+          <button class="bento-stage bento-stage--edits" type="button" data-youtube-id="" data-title="Founder Talking-Head Reel" data-ratio="9:16">
+            <div class="bento-top"><span class="bento-tag">Edits</span><span class="bento-ratio">9:16</span></div>
+            <span class="bento-play" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="#ffffff"><path d="M8 5v14l11-7z"/></svg></span>
+            <div class="bento-bottom"><h3 class="bento-title">Founder Talking-Head Reel</h3><p class="bento-meta">Pacing · Captions · B-roll</p></div>
+          </button>
+        </article>
+        <article class="bento-card is-hidden" data-tabs="edits">
+          <button class="bento-stage bento-stage--edits" type="button" data-youtube-id="" data-title="Podcast Highlight Cut" data-ratio="9:16">
+            <div class="bento-top"><span class="bento-tag">Edits</span><span class="bento-ratio">9:16</span></div>
+            <span class="bento-play" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="#ffffff"><path d="M8 5v14l11-7z"/></svg></span>
+            <div class="bento-bottom"><h3 class="bento-title">Podcast Highlight Cut</h3><p class="bento-meta">Multi-cam · Dynamic framing</p></div>
+          </button>
+        </article>
+        <article class="bento-card is-hidden" data-tabs="edits">
+          <button class="bento-stage bento-stage--edits" type="button" data-youtube-id="" data-title="Creator Documentary Short" data-ratio="9:16">
+            <div class="bento-top"><span class="bento-tag">Edits</span><span class="bento-ratio">9:16</span></div>
+            <span class="bento-play" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="#ffffff"><path d="M8 5v14l11-7z"/></svg></span>
+            <div class="bento-bottom"><h3 class="bento-title">Creator Documentary Short</h3><p class="bento-meta">Story arc · SFX · Color</p></div>
+          </button>
+        </article>
+
+        <!-- MOTION DESIGN TAB: 3 Vertical Cards -->
+        <article class="bento-card is-hidden" data-tabs="motion-design">
+          <button class="bento-stage bento-stage--motion" type="button" data-youtube-id="" data-title="Kinetic UI &amp; Typography" data-ratio="9:16">
+            <div class="bento-top"><span class="bento-tag">Motion Design</span><span class="bento-ratio">9:16</span></div>
+            <span class="bento-play" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="#ffffff"><path d="M8 5v14l11-7z"/></svg></span>
+            <div class="bento-bottom"><h3 class="bento-title">Kinetic UI &amp; Typography</h3><p class="bento-meta">2D/3D motion · Micro-animations</p></div>
+          </button>
+        </article>
+        <article class="bento-card is-hidden" data-tabs="motion-design">
+          <button class="bento-stage bento-stage--motion" type="button" data-youtube-id="" data-title="App Feature Walkthrough" data-ratio="9:16">
+            <div class="bento-top"><span class="bento-tag">Motion Design</span><span class="bento-ratio">9:16</span></div>
+            <span class="bento-play" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="#ffffff"><path d="M8 5v14l11-7z"/></svg></span>
+            <div class="bento-bottom"><h3 class="bento-title">App Feature Walkthrough</h3><p class="bento-meta">Screen compositing · Callouts</p></div>
+          </button>
+        </article>
+        <article class="bento-card is-hidden" data-tabs="motion-design">
+          <button class="bento-stage bento-stage--motion" type="button" data-youtube-id="" data-title="Brand Identity Bumper" data-ratio="9:16">
+            <div class="bento-top"><span class="bento-tag">Motion Design</span><span class="bento-ratio">9:16</span></div>
+            <span class="bento-play" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="#ffffff"><path d="M8 5v14l11-7z"/></svg></span>
+            <div class="bento-bottom"><h3 class="bento-title">Brand Identity Bumper</h3><p class="bento-meta">Logo reveal · Sound design</p></div>
+          </button>
+        </article>
+
+        <!-- AI COMMERCIALS TAB: 3 Vertical Cards -->
+        <article class="bento-card is-hidden" data-tabs="ai-commercials">
+          <button class="bento-stage" type="button" data-youtube-id="" data-title="AI Luxury Watch Spec Ad" data-ratio="9:16">
+            <img class="bento-thumb" src="assets/thumb-ai-commercial.jpg" alt="AI Luxury Watch Spec Ad thumbnail" />
+            <div class="bento-top"><span class="bento-tag">AI Commercials</span><span class="bento-ratio">9:16</span></div>
+            <span class="bento-play" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="#ffffff"><path d="M8 5v14l11-7z"/></svg></span>
+            <div class="bento-bottom"><h3 class="bento-title">AI Luxury Watch Spec Ad</h3><p class="bento-meta">Generative video · Sound design</p></div>
+          </button>
+        </article>
+        <article class="bento-card is-hidden" data-tabs="ai-commercials">
+          <button class="bento-stage bento-stage--meta" type="button" data-youtube-id="" data-title="AI Beverage Launch Film" data-ratio="9:16">
+            <div class="bento-top"><span class="bento-tag">AI Commercials</span><span class="bento-ratio">9:16</span></div>
+            <span class="bento-play" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="#ffffff"><path d="M8 5v14l11-7z"/></svg></span>
+            <div class="bento-bottom"><h3 class="bento-title">AI Beverage Launch Film</h3><p class="bento-meta">Veo / Kling · AI voiceover</p></div>
+          </button>
+        </article>
+        <article class="bento-card is-hidden" data-tabs="ai-commercials">
+          <button class="bento-stage bento-stage--edits" type="button" data-youtube-id="" data-title="AI Fashion Campaign Cut" data-ratio="9:16">
+            <div class="bento-top"><span class="bento-tag">AI Commercials</span><span class="bento-ratio">9:16</span></div>
+            <span class="bento-play" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="#ffffff"><path d="M8 5v14l11-7z"/></svg></span>
+            <div class="bento-bottom"><h3 class="bento-title">AI Fashion Campaign Cut</h3><p class="bento-meta">Consistent character · Color grade</p></div>
+          </button>
+        </article>
       </div>
     </section>
   </main>
+
+  <!-- VIDEO LIGHTBOX MODAL -->
+  <div class="video-modal" id="video-modal" hidden>
+    <div class="video-modal-backdrop" data-modal-close></div>
+    <div class="video-modal-dialog" id="video-modal-dialog" role="dialog" aria-modal="true" aria-labelledby="video-modal-title">
+      <div class="video-modal-bar">
+        <h3 class="video-modal-title" id="video-modal-title">Video Preview</h3>
+        <button class="video-modal-close" type="button" data-modal-close aria-label="Close video">✕</button>
+      </div>
+      <div class="video-modal-stage" id="video-modal-stage"></div>
+    </div>
+  </div>
 
   <script>
     (() => {
@@ -239,17 +341,54 @@
             t.setAttribute("aria-selected", String(active));
           });
           cards.forEach((card) => {
-            const match = filter === "all" || card.dataset.category === filter;
+            const match = card.dataset.tabs === filter;
             card.classList.toggle("is-hidden", !match);
           });
         });
       });
 
+      const modal = document.getElementById("video-modal");
+      const modalDialog = document.getElementById("video-modal-dialog");
+      const modalTitle = document.getElementById("video-modal-title");
+      const modalStage = document.getElementById("video-modal-stage");
+
+      const closeModal = () => {
+        if (!modal) return;
+        modal.hidden = true;
+        if (modalStage) modalStage.innerHTML = "";
+        document.body.style.overflow = "";
+      };
+
+      document.querySelectorAll("[data-modal-close]").forEach((el) => {
+        el.addEventListener("click", closeModal);
+      });
+      document.addEventListener("keydown", (e) => {
+        if (e.key === "Escape" && modal && !modal.hidden) closeModal();
+      });
+
       document.querySelectorAll(".bento-stage").forEach((btn) => {
         btn.addEventListener("click", () => {
+          if (!modal || !modalDialog || !modalTitle || !modalStage) return;
           const ytId = btn.dataset.youtubeId?.trim();
-          if (!ytId) return;
-          btn.outerHTML = `<iframe class="video-iframe" src="https://www.youtube.com/embed/${encodeURIComponent(ytId)}?autoplay=1&rel=0" title="Portfolio video" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>`;
+          const title = btn.dataset.title || "Video Preview";
+          const isVertical = btn.dataset.ratio === "9:16";
+
+          modalTitle.textContent = title;
+          modalDialog.classList.toggle("is-vertical", isVertical);
+
+          if (ytId) {
+            modalStage.innerHTML = `<iframe class="video-iframe" src="https://www.youtube.com/embed/${encodeURIComponent(ytId)}?autoplay=1&rel=0" title="${title}" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>`;
+          } else {
+            modalStage.innerHTML = `
+              <div class="video-modal-placeholder">
+                <svg width="40" height="40" viewBox="0 0 24 24" fill="#e8480c" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+                <p>YouTube video link coming soon</p>
+              </div>
+            `;
+          }
+
+          modal.hidden = false;
+          document.body.style.overflow = "hidden";
         });
       });
     })();
