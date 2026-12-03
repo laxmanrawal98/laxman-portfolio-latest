@@ -213,6 +213,38 @@ body.nav-hidden .nav { transform: translateY(-110%); }
   color: var(--ink-soft);
   letter-spacing: 0.04em;
 }
+.hero-connect {
+  margin-top: 0.45rem;
+  text-align: center;
+}
+.hero-connect-label {
+  font-size: 0.92rem;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--ink);
+  margin-bottom: 0.5rem;
+}
+.hero-connect-links {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1.25rem;
+}
+.hero-connect-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--ink-soft);
+  transition: color 0.2s var(--ease), transform 0.2s var(--ease);
+}
+.hero-connect-links a:hover {
+  color: var(--accent-deep);
+  transform: translateY(-1px);
+}
 .video-iframe {
   width: 100%;
   height: 100%;
